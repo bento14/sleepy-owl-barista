@@ -1,20 +1,26 @@
-# Candidates — sleepy owl barista
+# How the picture was picked
 
-Skill: ai-image-prompting (5-layer prompt, negative constraints,
-one-variable iteration) + illustrator (concept before rendering,
-focal point readable in under 2 seconds, limited warm palette).
+Skills applied: ai-image-prompting (brief first, five-layer
+prompt, negative constraints, iterate one variable at a time)
+and illustrator (concept before rendering, one focal point that
+reads in under two seconds, small warm palette).
 
-Concept A (chosen): cream apron, one eye wide / one half-shut,
-tongue out, big foreground mug. First render's heart was nearly
-symmetrical; one targeted edit changed only the latte art until
-one lobe ballooned and the other deflated into a drooping
-squiggle — the crooked gag the judge weighs third.
+Two concepts were generated from the same brief. The keeper has
+the cream apron, the wide-eye / half-shut-eye contrast, tongue
+out in concentration, and the mug large in the foreground. Its
+first render made the foam heart almost symmetrical, which
+killed the joke, so a single targeted edit changed only the
+latte art: one lobe ballooned while the other deflated sideways
+into a squiggle. Everything else stayed put.
 
-Concept B (rejected): sage apron, alarm clock + croissant. One
-eye fully closed (brief says half-shut) and the heart came out
-pretty and symmetrical, so the comedic payoff was missing.
+The rejected concept wore a sage apron beside an alarm clock
+and a croissant. One eye was fully closed instead of half-shut,
+and its heart came out neat and pretty, so both the brief's
+sleepy tell and the comedic payoff were missing.
 
-Gate check (internal, against the brief in order): A wins on
-subject tells, charm, crooked-heart gag and clarity; craft even.
-Final: 1024x1024 PNG, 729,793 bytes, sha256
+Head-to-head against the judge criteria in order -- on-subject
+tells, character charm, crooked-heart gag, visual clarity,
+craft -- the keeper wins the first four and ties on craft, so
+it is the entry. Final picture: 1024x1024 PNG, 729,793 bytes,
+sha256
 0ef3e21c66b47a93291fb2866f1848e38342e05c416814093e94ba74c4420148.
